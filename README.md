@@ -1,71 +1,265 @@
-# ResolveAI
+# ResolveAI | Enterprise Customer Support Intelligence
 
-An interactive front-end prototype of an AI-assisted customer support operations platform for mid-sized and large companies. It covers the whole path of a support ticket: classification, routing, drafting with human approval, service levels, incidents, knowledge, analytics and AI governance.
+### AI-Assisted Customer Operations, Intelligent Routing & Human-in-the-Loop Automation
 
-> **This is a prototype.** Haldenworks (the vendor in the demo), its customers, staff and conversations are fictional. No language model is called, no integration is connected and no data leaves the browser. See [What is simulated](docs/SIMULATED_CAPABILITIES.md).
+ResolveAI is an interactive AI-assisted customer support operations platform prototype designed for mid-sized companies and large enterprises managing complex, multilingual customer interactions.
 
-## Try it without installing anything
+The platform demonstrates how intelligent automation can streamline ticket classification, sentiment analysis, response generation, escalation, SLA management and enterprise knowledge retrieval.
 
-Open `resolveai-demo.html` in a browser. It is the complete app in one file.
+![ResolveAI Command Center](01-command-center.png)
 
-## Run it from source
+## Business Problem
 
-Requires Node.js 20.19 or newer. No API keys are needed.
+Enterprise customer support teams face increasingly complex operational challenges:
+
+- High volumes of customer support requests
+- Incorrect ticket classification and routing
+- Delayed responses and missed service-level agreements
+- Inconsistent customer communication
+- Fragmented internal knowledge
+- Limited visibility into recurring customer issues
+- AI reliability, privacy and governance concerns
+
+ResolveAI explores how AI-assisted workflows can address these challenges while maintaining human oversight and operational transparency.
+
+## Core Capabilities
+
+| Capability | Business Value |
+|---|---|
+| Intelligent Ticket Classification | Reduce manual ticket categorization |
+| Sentiment and Intent Analysis | Identify customer frustration and urgency |
+| AI Response Copilot | Support consistent and efficient communication |
+| Intelligent Routing | Improve ticket assignment and workload distribution |
+| SLA Management | Identify service-level risks and escalation needs |
+| Enterprise Knowledge Retrieval | Support contextual, source-grounded responses |
+| Customer Experience Analytics | Identify recurring issues and operational trends |
+| AI Governance | Support transparency, accountability and human oversight |
+| Sensitive Data Detection | Demonstrate privacy-oriented communication controls |
+| Multilingual Support | Support English and German customer interactions |
+
+## Application Showcase
+
+### 01 — Operations Command Center
+
+A centralized workspace for monitoring customer support KPIs, ticket volumes, operational performance and urgent issues.
+
+![Command Center](01-command-center.png)
+
+### 02 — Unified Intelligent Inbox
+
+A conversation-focused workspace featuring ticket management, customer context, multilingual conversations and intelligent recommendations.
+
+![Intelligent Inbox](02-intelligent-inbox.png)
+
+### 03 — AI Ticket Intelligence
+
+Simulated NLP capabilities covering intent detection, sentiment analysis, urgency scoring, topic extraction and duplicate identification.
+
+![AI Ticket Intelligence](03-ai-ticket-intelligence.png)
+
+### 04 — AI Response Copilot
+
+Source-grounded simulated response generation, tone adjustment, multilingual drafting and human approval before sending.
+
+![AI Response Copilot](04-ai-response-copilot.png)
+
+### 05 — Intelligent Routing & Escalation
+
+Transparent routing decisions, configurable rules, workload balancing and human overrides.
+
+![Routing and Escalation](05-routing-escalation.png)
+
+### 06 — SLA & Incident Management
+
+Operational monitoring of service deadlines, incident severity, escalation timelines and resolution ownership.
+
+![SLA Management](06-sla-management.png)
+
+### 07 — Enterprise Knowledge Hub
+
+Searchable, versioned knowledge articles with a simulated retrieval-augmented generation workflow and traceable sources.
+
+![Knowledge Hub](07-knowledge-hub.png)
+
+### 08 — Customer Experience Analytics
+
+Customer sentiment trends, satisfaction metrics, recurring issues, agent performance and illustrative forecasting.
+
+![Customer Analytics](08-customer-analytics.png)
+
+## Additional Enterprise Modules
+
+### AI Quality & Governance
+
+- AI evaluation examples
+- Measured simulation metrics and illustrative performance indicators
+- Human correction and oversight controls
+- Low-confidence recommendation review
+- Sensitive information detection
+- Exportable audit logs
+
+### Settings & Integrations
+
+- Team and permission configuration
+- Configurable SLA policies
+- AI confidence thresholds
+- Automation rules
+- Data retention settings
+- Enterprise integration previews
+
+## Technology Stack
+
+| Layer | Technology |
+|---|---|
+| Frontend | React 18 |
+| Build Tool | Vite |
+| Programming Language | JavaScript |
+| Interface | CSS and reusable React components |
+| Icons | Lucide React |
+| Typography | Instrument Sans (SIL Open Font License) |
+| Visualization | Custom SVG charts |
+| Persistence | Browser local storage |
+| AI Layer | Simulated classification, retrieval, drafting and evaluation |
+| Testing | Unit tests for business logic and AI simulation |
+| Development | Claude-assisted design and development |
+
+## Try the Application
+
+### Option 1 — No Installation Required
+
+Download and open `resolveai-demo.html` in your browser.
+
+This is a self-contained version of the complete application.
+
+### Option 2 — Run from Source
+
+Requires Node.js 20.19 or newer.
+
+No API keys are required.
 
 ```bash
+git clone https://github.com/ragni33/ResolveAI-Enterprise-Customer-Support.git
+cd ResolveAI-Enterprise-Customer-Support
 npm install
-npm run dev        # development server, prints a local address
-npm test           # unit tests for the logic and AI simulation
-npm run build      # production build in dist/
-npm run preview    # serve the production build
+npm run dev
 ```
 
-`npm run build:single` creates one self-contained HTML file in `dist-single/`. `npm run build:embed` creates a library in `dist-embed/` for pages that already load React 18.
+Open the local address displayed in the terminal.
 
-## Modules
+### Testing and Production Build
 
-| Module | What you can do |
-|---|---|
-| Command Center | Read live and historical key figures, filter by period and department, open urgent tickets, simulate incoming tickets |
-| Unified Inbox | Search, filter, sort and bulk-edit tickets, read English and German conversations, reply, add internal notes |
-| Ticket Intelligence | See category, intent, sentiment, urgency, frustration, topics and duplicates with their evidence, correct them, or analyse your own text |
-| Response Copilot | Review drafts, change tone and language, trace each statement to a source, approve before sending |
-| Routing and Escalation | Follow tickets from category to department, inspect decisions, override them, edit rules, balance workload |
-| SLA and Incidents | See every deadline on one time axis, escalate, manage incidents, owners, severity and timelines |
-| Knowledge Hub | Search and edit versioned articles, ask questions and follow the retrieval steps |
-| Experience Analytics | Explore sentiment, satisfaction, causes, forecast, agents, channels and AI acceptance with shared filters |
-| Quality and Governance | Compare measured and illustrative figures, review uncertain results, set oversight controls, test sensitive data detection, export the audit log |
-| Settings and Integrations | Manage team, permissions, SLA targets, thresholds, automations, retention and integration previews |
-
-## A five-minute tour
-
-1. **Command Center:** choose "Simulate incoming ticket". The ticket is classified, linked to the open incident and routed.
-2. **Inbox, RA-4181:** draft a reply in German, switch it to English, then open the approval step.
-3. **Copy an IBAN into the draft:** sending is blocked until it is hidden.
-4. **Routing, RA-4178:** a cancellation landed in Billing. The flow shows why, and one click corrects it.
-5. **Governance:** compare the accuracy that is really measured with the illustrative figures beside it. Your actions are in the audit log.
-6. **Settings, Demo workspace:** let the next AI request fail to see error handling, or reset everything.
-
-The demo clock starts on Tuesday, 17 November 2026, 10:42 CET and then runs in real time. Changes are kept in the browser's local storage.
-
-## Project structure
-
+```bash
+npm test
+npm run build
+npm run preview
 ```
+
+Additional build options:
+
+```bash
+npm run build:single
+npm run build:embed
+```
+
+The single-file build is generated in `dist-single/`.
+
+The embedded library is generated in `dist-embed/` for pages that already load React 18.
+
+The standard production build is generated in `dist/`.
+
+## Interactive Product Walkthrough
+
+1. **Command Center:** Simulate an incoming ticket and observe classification, incident linking and routing.
+
+2. **Intelligent Inbox:** Open ticket RA-4181, draft a response in German, translate it into English and review the approval step.
+
+3. **Sensitive Data Detection:** Enter a synthetic IBAN into a response draft and observe how the application blocks sending until the sensitive information is hidden.
+
+4. **Intelligent Routing:** Open ticket RA-4178, inspect an incorrect department assignment and apply a human correction.
+
+5. **AI Governance:** Compare measured simulation metrics with illustrative performance figures and review the audit log.
+
+6. **Error Handling:** Configure the next simulated AI request to fail and explore the recovery experience.
+
+The demonstration clock starts on 17 November 2026 at 10:42 CET and runs in real time.
+
+Application changes are persisted in browser local storage.
+
+## Project Architecture
+
+```text
 src/
-  screens/      one file per module
-  components/   reusable interface parts, charts, composer, brand
-  data/         synthetic datasets
-  services/     simulated API, demo clock, persistence
-  logic/        SLA, routing, metrics, formatting
-  ai/           simulation: classification, retrieval, drafting, forecast, evaluation
-  store/        application state and all actions
-  styles/       design tokens and styles
-tests/          unit tests
-docs/           architecture, simulated capabilities, roadmap
+  screens/       Individual application modules
+  components/    Reusable interface components and charts
+  data/          Synthetic enterprise datasets
+  services/      Simulated API, clock and persistence
+  logic/         SLA, routing, metrics and formatting
+  ai/            Classification, retrieval, drafting,
+                 forecasting and evaluation simulation
+  store/         Application state and actions
+  styles/        Design tokens and interface styles
+
+tests/           Unit tests
+docs/            Technical documentation and roadmap
 ```
 
-More detail: [Architecture](docs/ARCHITECTURE.md), [Simulated capabilities](docs/SIMULATED_CAPABILITIES.md), [Backend roadmap](docs/ROADMAP.md).
+## Technical Documentation
 
-## Built with
+- [Application Architecture](docs/ARCHITECTURE.md)
+- [Simulated AI Capabilities](docs/SIMULATED_CAPABILITIES.md)
+- [Backend Integration Roadmap](docs/ROADMAP.md)
 
-React 18, Vite, lucide-react icons and the Instrument Sans typeface (SIL Open Font License). Charts are drawn with plain SVG and need no chart library.
+## Responsible AI & Human Oversight
+
+ResolveAI demonstrates responsible AI design principles through:
+
+- Human approval before sending AI-generated responses
+- Transparent classification and routing decisions
+- Confidence-based recommendations
+- Human correction and feedback mechanisms
+- Traceable knowledge sources
+- Sensitive information detection
+- Audit trails and governance controls
+- Clear separation between measured simulation metrics and illustrative figures
+
+These features demonstrate enterprise AI governance concepts rather than certified regulatory compliance.
+
+## Future Development Roadmap
+
+Potential future integrations include:
+
+- Python and FastAPI backend
+- Claude API or other large language models
+- Embedding models and vector databases
+- Production RAG pipelines
+- PostgreSQL or Supabase
+- Enterprise CRM and ticketing platforms
+- n8n workflow automation
+- Authentication and role-based access control
+- Production AI evaluation and observability
+- Secure enterprise deployment
+
+## Prototype Status
+
+ResolveAI is an interactive front-end prototype.
+
+- Haldenworks, its customers, employees and conversations are fictional.
+- No external language model is called.
+- AI classification, sentiment analysis, retrieval, response generation and forecasting are simulated.
+- No external enterprise integrations are connected.
+- No customer data leaves the browser.
+- Illustrative performance figures are not measured enterprise outcomes.
+- The application is not a production customer support system.
+
+## Author
+
+**Ragni Chawala**
+
+M.Sc. Artificial Intelligence  
+BTU Cottbus–Senftenberg, Germany
+
+Areas of interest: Applied AI, Generative AI, AI Engineering, NLP, RAG, Agentic AI and Enterprise Intelligent Automation.
+
+---
+
+*Exploring how intelligent automation and responsible AI can transform enterprise customer operations.*
