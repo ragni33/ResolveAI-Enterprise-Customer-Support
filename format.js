@@ -1,0 +1,17 @@
+import { now, MIN, HOUR, DAY } from '../services/clock.js';
+let locale = 'en-GB';
+export const setLocale = (l) => { locale = l; };
+const f = (ts, o) => new Intl.DateTimeFormat(locale, { timeZone: 'Europe/Berlin', ...o }).format(ts);
+export const time = (ts) => f(ts, { hour: '2-digit', minute: '2-digit' });
+export const date = (ts) => f(ts, { day: 'numeric', month: 'short', year: 'numeric' });
+export const dayMonth = (ts) => f(ts, { day: 'numeric', month: 'short' });
+export const stamp = (ts) => (now() - ts < DAY && f(ts, { day: 'numeric' }) === f(now(), { day: 'numeric' }) ? time(ts) : `${dayMonth(ts)}, ${time(ts)}`);
+export const isoDate = (s) => date(new Date(`${s}T12:00:00Z`).getTime());
+export const num = (n, d = 0) => new Intl.NumberFormat(locale, { minimumFractionDigits: d, maximumFractionDigits: d }).format(n);
+export const pct = (x, d = 0) => (x == null || Number.isNaN(x) ? 'n/a' : `${num(x * 100, d)}%`);
+export const mins = (m) => (m == null || Number.isNaN(m) ? 'n/a' : m < 60 ? `${Math.round(m)}m` : hours(m / 60));
+export const hours = (h) => (h == null || Number.isNaN(h) ? 'n/a' : h < 48 ? `${num(h, h < 10 ? 1 : 0)}h` : `${num(h / 24, 1)}d`);
+export const since = (ts) => { const d = Math.max(0, now() - ts); return d < MIN ? 'now' : d < HOUR ? `${Math.floor(d / MIN)}m` : d < DAY ? `${Math.floor(d / HOUR)}h` : `${Math.floor(d / DAY)}d`; };
+const two = (n) => String(n).padStart(2, '0');
+export const countdown = (ms) => { const a = Math.abs(ms), d = Math.floor(a / DAY), h = Math.floor(a / HOUR), m = Math.floor((a % HOUR) / MIN), s = Math.floor((a % MIN) / 1000); return d >= 2 ? `${d}d ${h % 24}h` : `${two(h)}:${two(m)}:${two(s)}`; };
+export const money = (n) => `€${num(n, n % 1 ? 2 : 0)}`;

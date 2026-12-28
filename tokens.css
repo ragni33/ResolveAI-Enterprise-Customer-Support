@@ -1,0 +1,29 @@
+/* ResolveAI design tokens. Teal marks human action and healthy states. Lavender always marks AI output. */
+.ra {
+  --ground: #f2f4f4; --surface: #ffffff; --sunken: #f7f8f8; --raise: #ffffff;
+  --line: #dfe4e4; --line-strong: #c6cecf; --hover: #eef1f1; --select: #e3efec;
+  --ink: #1c2225; --ink-2: #4a555a; --ink-3: #667277;
+  --rail: #22282c; --rail-2: #2f373c; --rail-ink: #a9b4b8;
+  --teal: #0b8a74; --teal-ink: #08695a; --teal-soft: #dcf0eb; --teal-btn: #0a7765; --on-teal: #ffffff;
+  --ai: #8a72dc; --ai-ink: #5e48b8; --ai-soft: #efebfb; --ai-line: #d5caf4;
+  --red: #c93a3e; --red-ink: #ad2a30; --red-soft: #fbe9e8;
+  --amber: #c47a12; --amber-ink: #87500a; --amber-soft: #fbf0dc;
+  --blue: #2f7fc6; --rose: #c4517f; --grey: #98a3a7;
+  --s1: #0b8a74; --s2: #8a72dc; --s3: #c47a12; --s4: #2f7fc6; --s5: #c4517f;
+  --heat: 11 138 116; --shadow: 0 1px 2px rgb(20 30 34 / .06), 0 12px 32px rgb(20 30 34 / .16);
+  --font: 'Instrument Sans Variable', 'Instrument Sans', system-ui, sans-serif;
+  --r-s: 5px; --r-m: 8px; --r-l: 12px;
+}
+.ra[data-theme='dark'] {
+  --ground: #171b1e; --surface: #1f2428; --sunken: #1a1f22; --raise: #272d32;
+  --line: #333b40; --line-strong: #4a545a; --hover: #282f33; --select: #1d3a35;
+  --ink: #eef1f1; --ink-2: #b9c3c6; --ink-3: #93a0a5;
+  --rail: #121517; --rail-2: #242a2e; --rail-ink: #98a4a9;
+  --teal: #17a58b; --teal-ink: #5fd3bd; --teal-soft: #17362f; --teal-btn: #0d8270; --on-teal: #ffffff;
+  --ai: #8f7be6; --ai-ink: #bbadf6; --ai-soft: #2c2745; --ai-line: #4b4178;
+  --red: #dd5a5c; --red-ink: #f59a98; --red-soft: #40242a;
+  --amber: #c5801f; --amber-ink: #eebb6b; --amber-soft: #3a2e1a;
+  --blue: #3f8bd0; --rose: #cf5d8b; --grey: #7b878c;
+  --s1: #17a58b; --s2: #8f7be6; --s3: #c5801f; --s4: #3f8bd0; --s5: #cf5d8b;
+  --heat: 23 165 139; --shadow: 0 1px 2px rgb(0 0 0 / .3), 0 14px 36px rgb(0 0 0 / .5);
+}
